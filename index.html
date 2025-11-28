@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Documentație CountdownPopup</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background: white;
+            padding: 20px 30px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        header img { height: 45px; }
+        main { max-width: 900px; margin: auto; padding: 40px 20px; }
+        pre {
+            background: #1e1e1e;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            white-space: pre-wrap;
+        }
+        h1, h2 { margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://webrt.eu/img/wrt.png" alt="Logo">
+    <h2>CountdownPopup — Documentație</h2>
+</header>
+
+<main>
+
+    <h1>CountdownPopup</h1>
+    <p>
+        CountdownPopup este un popup JavaScript cu overlay care afișează un contor invers până la o dată specificată.
+        Zile, ore, minute și secunde sunt afișate în timp real.
+        Poți personaliza titlul, descrierea și data țintă.
+    </p>
+
+    <h2>1. Instalare</h2>
+    <p>Include fișierul JS:</p>
+<pre>&lt;script src="countdown-popup.js"&gt;&lt;/script&gt;</pre>
+
+    <h2>2. Inițializare automată</h2>
+    <p>
+        Scriptul funcționează automat la încărcarea paginii.
+        Popup-ul apare centrat cu overlay.
+    </p>
+
+    <h2>3. Configurare</h2>
+    <p>Poți seta titlul, descrierea și data țintă:</p>
+<pre>
+new CountdownPopup({
+    targetDate: "2025-01-01T00:00:00",
+    title: "Countdown până la 2025",
+    description: "Rămâneți aproape pentru eveniment!"
+});
+</pre>
+
+    <h2>4. Demo Live</h2>
+    <p>Popup-ul cu countdown se va afișa automat mai jos:</p>
+
+</main>
+
+<!-- DEMO -->
+<script src="countdown-popup.js"></script>
+
+</body>
+</html>
+
